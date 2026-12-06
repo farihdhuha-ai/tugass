@@ -1,0 +1,66 @@
+/* Pengaturan dasar halaman */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: gray;
+
+    /* Membuat kartu berada di tengah layar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Desain kartu profil */
+.profile-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    width: 550px;
+
+    /* Membuat foto dan tulisan berdampingan */
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Desain foto profil */
+.profile-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Desain nama */
+.profile-info h1 {
+    font-size: 36px;
+    color: #20242c;
+    margin: 0;
+}
+
+/* Desain judul About Me */
+.profile-info h3 {
+    font-size: 16px;
+    color: #444444;
+    margin-bottom: 8px;
+}
+
+/* Desain deskripsi */
+.profile-info p {
+    font-size: 15px;
+    color: #697386;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Menyesuaikan tampilan untuk HP */
+@media (max-width: 600px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+        width: 80%;
+        padding: 25px;
+    }
+}
